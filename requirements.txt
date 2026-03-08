@@ -1,0 +1,10 @@
+streamlit
+statsbombpy
+mplsoccer
+pandas
+numpy
+scikit-learn
+networkx
+matplotlib
+plotly
+google-generativeai
